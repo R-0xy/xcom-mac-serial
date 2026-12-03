@@ -6,6 +6,18 @@ A lightweight, zero-dependency native macOS serial debugging utility written in 
 
 ---
 
+## Screenshots · 界面截图
+
+### Light Mode · 单条收发与中文 UTF-8/GBK 通信
+
+![XCOM-Mac Light Mode & Single Send](docs/screenshot-light.png)
+
+### Dark Terminal & Multi-Command · 深色终端、HEX 16 进制显示与多条快捷发送
+
+![XCOM-Mac Dark Terminal & Multi-Command](docs/screenshot-dark-multi.png)
+
+---
+
 ## Origin & Attribution · 出处与说明
 
 - **Original Inspiration / 原出处**：本工具的界面分区（左上接收区、左下发送/多条发送区、右侧串口参数栏、底部收发计数状态栏）与操作习惯参考自 **正点原子（ALIENTEK）开源/配套发布的 Windows 串口调试助手 XCOM（V2.8）**（[openedv.com](http://www.openedv.com) / [alientek.com](http://www.alientek.com)）。
@@ -89,6 +101,9 @@ open ./build/XCOM-Mac.app
 ├─ Tests/
 │  ├─ SerialEngineTests.swift # POSIX PTY 虚拟串口自动化测试
 │  └─ run_tests.sh         # 测试入口脚本
+├─ docs/
+│  ├─ screenshot-light.png      # 浅色模式与单条收发截图
+│  └─ screenshot-dark-multi.png # 深色终端、HEX 与多条发送截图
 ├─ make_icon.swift         # 使用 CoreGraphics 动态生成 AppIcon.icns
 ├─ build.sh                # 一键编译、生成图标与打包 .app 脚本
 ├─ LICENSE                 # MIT License

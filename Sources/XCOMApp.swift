@@ -33,7 +33,7 @@ struct ContentView: View {
                 SerialLogView(vm: vm)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
-            .frame(minHeight: 240, maxHeight: .infinity)
+            .frame(minHeight: 310, idealHeight: 390, maxHeight: .infinity)
 
             // 下半部分：发送区
             VStack(spacing: 0) {
@@ -45,7 +45,7 @@ struct ContentView: View {
                     multiSendPanel
                 }
             }
-            .frame(minHeight: 175, idealHeight: 205, maxHeight: 340)
+            .frame(minHeight: 165, idealHeight: 190, maxHeight: 320)
         }
     }
 
@@ -360,6 +360,7 @@ struct ContentView: View {
                                         .font(.system(size: 10, weight: .semibold))
                                 }
                                 .menuStyle(.borderedButton)
+                                .menuIndicator(.hidden)
                                 .controlSize(.small)
                                 .frame(width: 26)
                                 .disabled(vm.isConnected)
